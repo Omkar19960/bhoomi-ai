@@ -1,0 +1,14 @@
+.venv
+venv
+env
+__pycache__
+*.py[cod]
+.env
+.git
+.pytest_cache
+datasets
+models/checkpoints
+logs
+outputs
+mlruns
+mlartifacts

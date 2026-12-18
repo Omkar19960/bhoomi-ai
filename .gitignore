@@ -1,0 +1,40 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+.venv311/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Dataset
+datasets/
+data/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs and cache
+logs/
+*.log
+.streamlit/secrets.toml
+
+# OS and IDE
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Temporary files
+*.tmp
+*.bak
+bhoomi_ai.db
+*.db
+outputs/reports/
